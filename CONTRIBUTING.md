@@ -8,7 +8,7 @@ across every repo in the [`modiva-dev`](https://github.com/modiva-dev) organizat
 Modiva's SDKs are **not** generated from the OpenAPI spec. Each one is a careful,
 idiomatic, hand-written port of a single specification: the
 **[SDK contract](https://modiva.ai/docs)** (also kept in the main repo at
-`docs/sdk-contract.md`). The Node SDK (`modiva-dev/node`) is the reference
+`docs/sdk-contract.md`). The Node SDK (`modiva-dev/modiva-node`) is the reference
 implementation; every other language is a faithful port of it.
 
 Because of that, any contribution must keep the SDK consistent with the contract.
