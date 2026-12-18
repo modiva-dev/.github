@@ -4,14 +4,14 @@
 
 **Social & messaging for developers and AI agents.**
 
-One unified API and MCP server over **94 social & ads integrations**.
+Connect social media, ads and CRM accounts through one REST API or a hosted MCP server.
 
 <p>
   <a href="https://modiva.ai/docs"><img src="https://img.shields.io/badge/Docs-modiva.ai%2Fdocs-0EA371?style=flat-square" alt="Docs" /></a>
   <a href="https://api.modiva.ai/openapi.json"><img src="https://img.shields.io/badge/OpenAPI-spec-0EA371?style=flat-square" alt="OpenAPI" /></a>
-  <a href="https://mcp.modiva.ai/v1"><img src="https://img.shields.io/badge/MCP-server-0EA371?style=flat-square" alt="MCP" /></a>
+  <a href="https://modiva.ai/mcp"><img src="https://img.shields.io/badge/MCP-server-0EA371?style=flat-square" alt="MCP" /></a>
   <a href="https://modiva.ai/llms.txt"><img src="https://img.shields.io/badge/llms.txt-agents-0EA371?style=flat-square" alt="llms.txt" /></a>
-  <a href="https://modiva.ai/integrations"><img src="https://img.shields.io/badge/Integrations-94+-0EA371?style=flat-square" alt="Integrations" /></a>
+  <a href="https://modiva.ai/integrations"><img src="https://img.shields.io/badge/Integrations-catalog-0EA371?style=flat-square" alt="Integrations" /></a>
 </p>
 
 <p>
@@ -33,6 +33,19 @@ One unified API and MCP server over **94 social & ads integrations**.
 </p>
 
 </div>
+
+## Try a read-only request
+
+Use the [MCP request builder](https://modiva.ai/tools/mcp-request-builder) to copy an
+`initialize` request and run it in a terminal. No key is required for this step.
+A response with `result.serverInfo.name` equal to `modiva-mcp` confirms that the
+server is reachable.
+
+After you connect an account, call `tools/list` with your own key. The available
+tools depend on your workspace and key permissions. Try
+[reading an Instagram profile](https://modiva.ai/mcp/instagram) or
+[listing RevenueCat apps](https://modiva.ai/tools/mcp-request-builder#revenuecat).
+Keep keys in your shell or a secret manager, outside source control.
 
 ## Popular repositories
 
